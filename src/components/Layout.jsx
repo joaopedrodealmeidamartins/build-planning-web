@@ -65,6 +65,11 @@ export default function Layout({ children }) {
                   👷 Novo responsável
                 </Link>
                 <Link
+                  to="/materiais" className={isActive("/materiais")}
+                >
+                  🧱 Materiais
+                </Link>
+                <Link
                   to="/relatorios/panorama"
                   className={isActive("/relatorios/panorama")}
                 >

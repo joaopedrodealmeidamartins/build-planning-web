@@ -5,6 +5,7 @@ import LoginPage from "./pages/LoginPage.jsx";
 import DashboardGerente from "./pages/DashboardGerente.jsx";
 import DashboardExecucao from "./pages/DashboardExecucao.jsx";
 import ObraFormPage from "./pages/ObraFormPage.jsx";
+import MateriaisPage from "./pages/MateriaisPage.jsx";
 import ObraDetalhePage from "./pages/ObraDetalhePage.jsx";
 import ExecucaoFormPage from "./pages/ExecucaoFormPage.jsx";
 import RelatorioPanoramaPage from "./pages/RelatorioPanoramaPage.jsx";
@@ -81,6 +82,17 @@ export default function App() {
           <PrivateRoute>
             <Layout>
               <RelatorioPanoramaPage />
+            </Layout>
+          </PrivateRoute>
+        }
+      />
+
+      <Route
+        path="/materiais"
+        element={
+          <PrivateRoute>
+            <Layout>
+              <MateriaisPage />
             </Layout>
           </PrivateRoute>
         }
